@@ -1,1 +1,1 @@
-CONNECTION_DATABASE = "school.ghddb"
+CONNECTION_DATABASE = "school.
